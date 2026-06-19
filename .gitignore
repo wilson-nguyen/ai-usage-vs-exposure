@@ -1,0 +1,77 @@
+# ============================================================
+#  Raw source data: public, downloaded, NOT committed
+#  (AEI CC-BY 4.0, O*NET, AIOE, Eloundou, BLS). See data/README.md.
+# ============================================================
+data/raw/
+
+# ============================================================
+#  Processed data: ignore intermediates, COMMIT the cached files
+#  the notebook needs to reproduce results top-to-bottom.
+# ============================================================
+data/processed/*
+!data/processed/health_tasks_base.csv
+!data/processed/health_tasks_consensus_labeled.csv
+!data/processed/health_tasks_labeled.csv
+!data/processed/expert_labels_74.csv
+!data/processed/analytic_table.parquet
+
+# ============================================================
+#  Secrets: never commit
+# ============================================================
+.env
+*.env
+.env.*
+ANTHROPIC_API_KEY*
+*.key
+*.pem
+
+# ============================================================
+#  Python / Jupyter / OS
+# ============================================================
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.DS_Store
+
+# ============================================================
+#  Development scratch: do NOT publish
+#  (the notebook is self-contained; these are working artifacts)
+# ============================================================
+analysis_backup_pre_*.ipynb
+_mock.ipynb
+_preview_*.png
+analysis_cells.txt
+analysis_code1.txt
+analysis_code2.txt
+analysis_md.txt
+analysis_starter.py
+.writetest_xyz
+labeling_package.zip
+*.bak
+PROJECT_BLUEPRINT.md
+validation_to_code.xlsx
+writeup/
+
+# ============================================================
+#  scripts/: publish only the upstream data + labeling pipeline.
+#  Everything else in scripts/ is one-off notebook tooling and is
+#  intentionally excluded so the repo reads as the finished study.
+# ============================================================
+scripts/*
+!scripts/README.md
+!scripts/download_onet.py
+!scripts/classify_barriers.py
+!scripts/make_coding_template.py
+!scripts/check_batch.py
+!scripts/concat_batches.py
+!scripts/merge_and_validate_labels.py
+!scripts/compute_kappa.py
+!scripts/test_retest.py
+!scripts/rebuild_consensus_data.py
+!scripts/decomposition_abc.py
+!scripts/make_decomposition_figures.py
+!scripts/make_figures.py
+!scripts/pin_requirements.py

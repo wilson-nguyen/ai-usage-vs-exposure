@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "The Healthcare AI-Usage Gap: Predicted Exposure vs. Revealed Claude Usage"
+abstract: >-
+  A descriptive, task-level study of where Claude is and is not used across U.S.
+  health-occupation tasks, using the Anthropic Economic Index as the usage signal.
+  It extends the occupation-level "observed exposure" measure of Massenkoff and
+  McCrory (2026) to the task level within healthcare, separating capability limits
+  (physical and perceptual) from adoption frictions (liability, PHI, clinical
+  judgment). Barrier labels are a three-model consensus validated against the
+  author's blind hand coding at mean Cohen's kappa 0.80.
+type: software
+authors:
+  - family-names: Nguyen
+    given-names: Wilson
+date-released: 2026-06-19
+license: MIT
+keywords:
+  - Anthropic Economic Index
+  - labor economics
+  - AI adoption
+  - healthcare
+  - O*NET
+  - task-level measurement

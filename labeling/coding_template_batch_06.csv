@@ -1,0 +1,199 @@
+task_id,Task
+991,Interpret clinical or diagnostic test results.
+992,Refer patients to ophthalmic surgeons or other physicians.
+993,"Provide training related to clinical methods or orthoptics to students, resident physicians, or other health professionals."
+994,Prepare diagnostic or treatment reports for other medical practitioners or therapists.
+995,"Collaborate with ophthalmologists, optometrists, or other specialists in the diagnosis, treatment, or management of conditions such as glaucoma, cataracts, and retinal diseases."
+996,"Assist ophthalmologists in diagnostic ophthalmic procedures, such as ultrasonography, fundus photography, and tonometry."
+997,Perform vision screening of children in schools or community health centers.
+998,Participate in clinical research projects.
+999,Present or publish scientific papers.
+1000,"Conduct chemical analysis of body fluids, including blood, urine, or spinal fluid, to determine presence of normal or abnormal components."
+1001,Analyze laboratory findings to check the accuracy of the results.
+1002,"Operate, calibrate, or maintain equipment used in quantitative or qualitative analysis, such as spectrophotometers, calorimeters, flame photometers, or computer-controlled analyzers."
+1003,"Collect and study blood samples to determine the number of cells, their morphology, or their blood group, blood type, or compatibility for transfusion purposes, using microscopic techniques."
+1004,Enter data from analysis of medical tests or clinical results into computer for storage.
+1005,Establish or monitor quality assurance programs or activities to ensure the accuracy of laboratory results.
+1006,Analyze samples of biological material for chemical content or reaction.
+1007,"Set up, clean, and maintain laboratory equipment."
+1008,"Provide technical information about test results to physicians, family members, or researchers."
+1009,"Cultivate, isolate, or assist in identifying microbial organisms or perform various tests on these microorganisms."
+1010,"Supervise, train, or direct lab assistants, medical and clinical laboratory technicians or technologists, or other medical laboratory workers engaged in laboratory testing."
+1011,"Develop, standardize, evaluate, or modify procedures, techniques, or tests used in the analysis of specimens or in medical laboratory experiments."
+1012,"Harvest cell cultures at optimum time, based on knowledge of cell cycle differences and culture conditions."
+1013,"Select and prepare specimens and media for cell cultures, using aseptic technique and knowledge of medium components and cell requirements."
+1014,"Obtain, cut, stain, and mount biological material on slides for microscopic study and diagnosis, following standard laboratory procedures."
+1015,Conduct medical research under direction of microbiologist or biochemist.
+1016,"Count numbers of chromosomes and identify the structural abnormalities by viewing culture slides through microscopes, light microscopes, or photomicroscopes."
+1017,"Arrange and attach chromosomes in numbered pairs on karyotype charts, using standard genetics laboratory practices and nomenclature, to identify normal or abnormal chromosomes."
+1018,"Analyze chromosomes found in biological specimens to aid diagnoses and treatments for genetic diseases such as congenital birth defects, fertility problems, and hematological disorders."
+1019,Examine chromosomes found in biological specimens to detect abnormalities.
+1020,Create chromosome images using computer imaging systems.
+1021,Select appropriate culturing system or procedure based on specimen type and reason for referral.
+1022,"Harvest cell cultures using substances such as mitotic arrestants, cell releasing agents, and cell fixatives."
+1023,Summarize test results and report to appropriate authorities.
+1024,"Describe chromosome, FISH and aCGH analysis results in Internations System of Cytogenetic Nomenclature (ISCN) language."
+1025,Prepare slides of cell cultures following standard procedures.
+1026,"Recognize and report abnormalities in the color, size, shape, composition, or pattern of cells."
+1027,"Prepare biological specimens such as amniotic fluids, bone marrow, tumors, chorionic villi, and blood, for chromosome examinations."
+1028,"Extract, measure, dilute as appropriate, label, and prepare DNA for array analysis."
+1029,"Select or prepare specimens and media for cell cultures using aseptic techniques, knowledge of medium components, or cell nutritional requirements."
+1030,"Input details of specimen processing, analysis, and technical issues into logs or laboratory information systems (LIS)."
+1031,"Apply prepared specimen and control to appropriate grid, run instrumentation, and produce analyzable results."
+1032,Select banding methods to permit identification of chromosome pairs.
+1033,Stain slides to make chromosomes visible for microscopy.
+1034,Input details of specimens into logs or computer systems.
+1035,"Communicate test results or technical information to patients, physicians, family members, or researchers."
+1036,"Select appropriate methods of preparation and storage of media to maintain potential of hydrogen (pH), sterility, or ability to support growth."
+1037,"Develop, implement, and monitor quality control and quality assurance programs to ensure accurate and precise test performance and reports."
+1038,Determine optimal time sequences and methods for manual or robotic cell harvests.
+1039,Evaluate appropriateness of received specimens for requested tests.
+1040,Communicate to responsible parties unacceptable specimens and suggest remediation for future submissions.
+1041,"Identify appropriate methods of specimen collection, preservation, or transport."
+1042,Archive case documentation and study materials as required by regulations and laws.
+1043,Supervise subordinate laboratory staff.
+1044,"Maintain laboratory equipment such as photomicroscopes, inverted microscopes, and standard darkroom equipment."
+1045,"Develop and implement training programs for trainees, medical students, resident physicians or post-doctoral fellows."
+1046,Submit slides with abnormal cell structures to pathologists for further examination.
+1047,"Examine cell samples to detect abnormalities in the color, shape, or size of cellular components and patterns."
+1048,Provide patient clinical data or microscopic findings to assist pathologists in the preparation of pathology reports.
+1049,Document specimens by verifying patients' and specimens' information.
+1050,"Maintain effective laboratory operations by adhering to standards of specimen collection, preparation, or laboratory safety."
+1051,"Prepare and analyze samples, such as Papanicolaou (PAP) smear body fluids and fine needle aspirations (FNAs), to detect abnormal conditions."
+1052,Examine specimens using microscopes to evaluate specimen quality.
+1053,Assist pathologists or other physicians to collect cell samples such as by fine needle aspiration (FNA) biopsies.
+1054,Assign tasks or coordinate task assignments to ensure adequate performance of laboratory activities.
+1055,"Adjust, maintain, or repair laboratory equipment such as microscopes."
+1056,Attend continuing education programs that address laboratory issues.
+1057,Examine specimens to detect abnormal hormone conditions.
+1058,"Prepare cell samples by applying special staining techniques, such as chromosomal staining, to differentiate cells or cell components."
+1059,Perform karyotyping or organizing of chromosomes according to standardized ideograms.
+1060,Stain tissue specimens with dyes or other chemicals to make cell details visible under microscopes.
+1061,Cut sections of body tissues for microscopic examination using microtomes.
+1062,Mount tissue specimens on glass slides.
+1063,Embed tissue specimens into paraffin wax blocks or infiltrate tissue specimens with wax.
+1064,Examine slides under microscopes to ensure tissue preparation meets laboratory requirements.
+1065,Freeze tissue specimens.
+1066,Perform procedures associated with histochemistry to prepare specimens for immunofluorescence or microscopy.
+1067,"Operate computerized laboratory equipment to dehydrate, decalcify, or microincinerate tissue samples."
+1068,"Maintain laboratory equipment such as microscopes, mass spectrometers, microtomes, immunostainers, tissue processors, embedding centers, and water baths."
+1069,"Identify tissue structures or cell components to be used in the diagnosis, prevention, or treatment of diseases."
+1070,Supervise histology laboratory activities.
+1071,"Prepare or use prepared tissue specimens for teaching, research or diagnostic purposes."
+1072,Teach students or other staff.
+1073,Perform electron microscopy or mass spectrometry to analyze specimens.
+1074,"Conduct chemical analyses of body fluids, such as blood or urine, using microscope or automatic analyzer to detect abnormalities or diseases and enter findings into computer."
+1075,"Analyze the results of tests or experiments to ensure conformity to specifications, using special mechanical or electrical devices."
+1076,"Set up, maintain, calibrate, clean, and test sterility of medical laboratory equipment."
+1077,"Prepare standard volumetric solutions or reagents to be combined with samples, following standardized formulas or experimental procedures."
+1078,"Collect blood or tissue samples from patients, observing principles of asepsis to obtain blood sample."
+1079,Supervise or instruct other technicians or laboratory assistants.
+1080,Conduct blood tests for transfusion purposes and perform blood counts.
+1081,"Inoculate fertilized eggs, broths, or other bacteriological media with organisms."
+1082,"Obtain specimens, cultivating, isolating, and identifying microorganisms for analysis."
+1083,Examine cells stained with dye to locate abnormalities.
+1084,Consult with a pathologist to determine a final diagnosis when abnormal cells are found.
+1085,"Cut, stain, and mount tissue samples for examination by pathologists."
+1086,Perform medical research to further control or cure disease.
+1087,"Test raw materials, processes, or finished products to determine quality or quantity of materials or characteristics of a substance."
+1088,"Analyze and record test data to issue reports that use charts, graphs, or narratives."
+1089,"Clean calcareous deposits, accretions, and stains from teeth and beneath margins of gums, using dental instruments."
+1090,Record and review patient medical histories.
+1091,"Examine gums, using probes, to locate periodontal recessed gums and signs of gum disease."
+1092,Feel and visually examine gums for sores and signs of disease.
+1093,Expose and develop x-ray film.
+1094,Chart conditions of decay and disease for diagnosis and treatment by dentist.
+1095,Maintain dental equipment and sharpen and sterilize dental instruments.
+1096,Feel lymph nodes under patient's chin to detect swelling or tenderness that could indicate presence of oral cancer.
+1097,Provide clinical services or health education to improve and maintain the oral health of patients or the general public.
+1098,Apply fluorides or other cavity preventing agents to arrest dental decay.
+1099,Maintain patient recall system.
+1100,Administer local anesthetic agents.
+1101,Remove excess cement from coronal surfaces of teeth.
+1102,Conduct dental health clinics for community groups to augment services of dentist.
+1103,Remove sutures and dressings.
+1104,"Place and remove rubber dams, matrices, and temporary restorations."
+1105,Make impressions for study casts.
+1106,"Conduct electrocardiogram (EKG), phonocardiogram, echocardiogram, stress testing, or other cardiovascular tests to record patients' cardiac activity, using specialized electronic test equipment, recording devices, or laboratory instruments."
+1107,Explain testing procedures to patients to obtain cooperation and reduce anxiety.
+1108,Monitor patients' blood pressure and heart rate using electrocardiogram (EKG) equipment during diagnostic or therapeutic procedures to notify the physician if something appears wrong.
+1109,"Obtain and record patient identification, medical history, or test results."
+1110,"Monitor patients' comfort and safety during tests, alerting physicians to abnormalities or changes in patient responses."
+1111,Prepare and position patients for testing.
+1112,"Attach electrodes to the patients' chests, arms, and legs, connect electrodes to leads from the electrocardiogram (EKG) machine, and operate the EKG machine to obtain a reading."
+1113,Adjust equipment and controls according to physicians' orders or established protocol.
+1114,"Check, test, and maintain cardiology equipment, making minor repairs when necessary, to ensure proper operation."
+1115,Supervise or train other cardiology technologists or students.
+1116,Compare measurements of heart wall thickness and chamber sizes to standard norms to identify abnormalities.
+1117,Maintain a proper sterile field during surgical procedures.
+1118,"Observe ultrasound display screen and listen to signals to record vascular information, such as blood pressure, limb volume changes, oxygen saturation, or cerebral circulation."
+1119,"Assist surgeons with vascular procedures, such as preparing balloons and stents."
+1120,"Assist physicians in the diagnosis and treatment of cardiac or peripheral vascular treatments, such as implanting pacemakers or assisting with balloon angioplasties to treat blood vessel blockages."
+1121,Assess cardiac physiology and calculate valve areas from blood flow velocity measurements.
+1122,Operate diagnostic imaging equipment to produce contrast enhanced radiographs of heart and cardiovascular system.
+1123,"Observe gauges, recorder, and video screens of data analysis system during imaging of cardiovascular system."
+1124,Inject contrast medium into patients' blood vessels.
+1125,"Transcribe, type, and distribute reports of diagnostic procedures for interpretation by physician."
+1126,"Enter factors such as amount and quality of radiation beam, and filming sequence, into computer."
+1127,"Conduct tests of pulmonary system, using spirometer or other respiratory testing equipment."
+1128,Activate fluoroscope and camera to produce images used to guide catheter through cardiovascular system.
+1129,"Set up 24-hour Holter and event monitors, scan and interpret tapes, and report results to physicians."
+1130,"Perform general administrative tasks, such as scheduling appointments or ordering supplies or equipment."
+1131,"Observe screen during scan to ensure that image produced is satisfactory for diagnostic purposes, making adjustments to equipment as required."
+1132,Observe and care for patients throughout examinations to ensure their safety and comfort.
+1133,Provide sonogram and oral or written summary of technical findings to physician for use in medical diagnosis.
+1134,Select appropriate equipment settings and adjust patient positions to obtain the best sites and angles.
+1135,"Operate ultrasound equipment to produce and record images of the motion, shape, and composition of blood, organs, tissues, or bodily masses, such as fluid accumulations."
+1136,"Decide which images to include, looking for differences between healthy and pathological areas."
+1137,"Prepare patient for exam by explaining procedure, transferring patient to ultrasound table, scrubbing skin and applying gel, and positioning patient properly."
+1138,"Determine whether scope of exam should be extended, based on findings."
+1139,"Obtain and record accurate patient history, including prior test results or information from physical examinations."
+1140,"Maintain records that include patient information, sonographs and interpretations, files of correspondence, publications and regulations, or quality assurance records, such as pathology, biopsy, or post-operative reports."
+1141,"Record and store suitable images, using camera unit connected to the ultrasound equipment."
+1142,"Coordinate work with physicians or other healthcare team members, including providing assistance during invasive procedures."
+1143,"Clean, check, and maintain sonographic equipment, submitting maintenance requests or performing minor repairs as necessary."
+1144,"Perform clerical duties, such as scheduling exams or special procedures, keeping records, or archiving computerized images."
+1145,"Perform legal and ethical duties, including preparing safety or accident reports, obtaining written consent from patient to perform invasive procedures, or reporting symptoms of abuse or neglect."
+1146,Supervise or train students or other medical sonographers.
+1147,"Perform medical procedures, such as administering oxygen, inserting and removing airways, taking vital signs, or giving emergency treatment, such as first aid or cardiopulmonary resuscitation (CPR)."
+1148,"Maintain stock and supplies, preparing supplies for special examinations and ordering supplies when necessary."
+1149,Process and code film from procedures and complete appropriate documentation.
+1150,Load and unload film cassettes used to record images from procedures.
+1151,"Administer radiopharmaceuticals or radiation intravenously to detect or treat diseases, using radioisotope equipment, under direction of a physician."
+1152,"Detect and map radiopharmaceuticals in patients' bodies, using a camera to produce photographic or computer images."
+1153,"Process cardiac function studies, using computer."
+1154,"Calculate, measure, and record radiation dosage or radiopharmaceuticals received, used, and disposed, using computer and following physician's prescription."
+1155,Record and process results of procedures.
+1156,Produce a computer-generated or film image for interpretation by a physician.
+1157,"Prepare stock radiopharmaceuticals, adhering to safety standards that minimize radiation exposure to workers and patients."
+1158,Explain test procedures and safety precautions to patients and provide them with assistance during test procedures.
+1159,Perform quality control checks on laboratory equipment or cameras.
+1160,"Dispose of radioactive materials and store radiopharmaceuticals, following radiation safety procedures."
+1161,Gather information on patients' illnesses and medical history to guide the choice of diagnostic procedures for therapy.
+1162,Maintain and calibrate radioisotope and laboratory equipment.
+1163,"Measure glandular activity, blood volume, red cell survival, or radioactivity of patient, using scanners, Geiger counters, scintillometers, or other laboratory equipment."
+1164,Train or supervise student or subordinate nuclear medicine technologists.
+1165,"Position radiation fields, radiation beams, and patient to allow for most effective treatment of patient's disease, using computer."
+1166,"Add radioactive substances to biological specimens, such as blood, urine, or feces, to determine therapeutic drug or hormone levels."
+1167,Develop treatment procedures for nuclear medicine treatment programs.
+1168,"Review and evaluate developed x-rays, video tape, or computer-generated information to determine if images are satisfactory for diagnostic purposes."
+1169,Operate or oversee operation of radiologic or magnetic imaging equipment to produce images of the body for diagnostic purposes.
+1170,Use radiation safety measures and protection devices to comply with government regulations and to ensure safety of patients and staff.
+1171,"Position imaging equipment and adjust controls to set exposure time and distance, according to specification of examination."
+1172,Explain procedures and observe patients to ensure safety and comfort during scan.
+1173,Position and immobilize patient on examining table.
+1174,Take thorough and accurate patient medical histories.
+1175,"Key commands and data into computer to document and specify scan sequences, adjust transmitters and receivers, or photograph certain images."
+1176,"Set up examination rooms, ensuring that all necessary equipment is ready."
+1177,"Monitor patients' conditions and reactions, reporting abnormal signs to physician."
+1178,"Record, process, and maintain patient data or treatment records and prepare reports."
+1179,Monitor video display of area being scanned and adjust density or contrast to improve picture quality.
+1180,Coordinate work with clerical personnel or other technologists.
+1181,"Provide assistance in dressing or changing seriously ill, injured, or disabled patients."
+1182,Prepare and administer oral or injected contrast media to patients.
+1183,Remove and process film.
+1184,Operate fluoroscope to aid physician to view and guide wire or catheter through blood vessels to area of interest.
+1185,"Collaborate with other medical team members, such as physicians or nurses, to conduct angiography or special vascular procedures."
+1186,"Measure thickness of section to be radiographed, using instruments similar to measuring tapes."
+1187,Assign duties to radiologic staff to maintain patient flows and achieve production goals.
+1188,Perform scheduled maintenance or minor emergency repairs on radiographic equipment.
