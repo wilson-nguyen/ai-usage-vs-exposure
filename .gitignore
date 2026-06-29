@@ -66,6 +66,7 @@ scripts/*
 !scripts/classify_barriers.py
 !scripts/make_coding_template.py
 !scripts/check_batch.py
+!scripts/check_label_files.py
 !scripts/concat_batches.py
 !scripts/merge_and_validate_labels.py
 !scripts/compute_kappa.py
@@ -75,3 +76,4 @@ scripts/*
 !scripts/make_decomposition_figures.py
 !scripts/make_figures.py
 !scripts/pin_requirements.py
+!scripts/smoke_test.py

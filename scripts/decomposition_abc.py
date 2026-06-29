@@ -5,7 +5,7 @@ Inputs (all public CC-BY, in data/raw/hf_aei/, from the Anthropic Economic Index
   A: release_2025_03_27/automation_vs_augmentation_by_task.csv   (collaboration mode per O*NET task)
   B: release_2025_09_15/.../aei_raw_claude_ai_*.csv  and  aei_raw_1p_api_*.csv  (channel task mix)
   C: release_2025_03_27/cluster_level_data/cluster_level_dataset.tsv             (630 bottom-up clusters)
-Plus the project's own labels: data/processed/health_tasks_llm_labeled.csv (+ _base for task text).
+Plus the project's own labels: data/processed/health_tasks_consensus_labeled.csv (+ _base for task text).
 
 Run from repo root:  python scripts/decomposition_abc.py
 """
@@ -28,7 +28,7 @@ print(f"[robustness] {_shared} of {len(_ga)} unique O*NET task texts are shared 
       f"-> the .max() health flag does not overlabel; shares are identical under a strict all-mappings-health rule.\n")
 
 # project LLM labels joined to task text (key) via health_tasks_base
-llm=pd.read_csv(f'{PROC}/health_tasks_llm_labeled.csv')
+llm=pd.read_csv(f'{PROC}/health_tasks_consensus_labeled.csv')
 base=pd.read_csv(f'{PROC}/health_tasks_base.csv')[['task_id','key']]
 lab=llm.merge(base,on='task_id',how='left'); lab['t']=nz(lab['key'])
 

@@ -46,6 +46,8 @@ The notebook ships with outputs, figures, and cached labels, so it reads as is. 
 2. `pip install -r requirements.txt`
 3. Open `analysis.ipynb` and Run All.
 
+To verify the environment and the headline result *without* downloading the raw data, run `python scripts/smoke_test.py` (it uses only the committed `data/processed/` files).
+
 The cached label files in `data/processed/` (the consensus labels, the regex labels, and the author's validation set) are committed, so the regressions and figures reproduce without re-running the labeling pipeline.
 
 ## Repository structure
